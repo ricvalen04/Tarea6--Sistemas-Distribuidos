@@ -1,0 +1,33 @@
+# --- Java / Spring Boot ---
+target/
+*.jar
+*.war
+*.class
+
+# --- Maven wrapper ---
+mvnw
+mvnw.cmd
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- IDEs ---
+.idea/
+*.iml
+*.classpath
+*.project
+*.settings/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+env/
+venv/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Logs y temporales ---
+*.log
+*.tmp
+*.bak
